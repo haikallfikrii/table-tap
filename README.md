@@ -71,6 +71,8 @@ Do **not** commit `config/config.php`, `leads/`, or raw WhatsApp photo dumps.
 | [`docs/hours-open-close.md`](docs/hours-open-close.md) | Shop open/close hours |
 | [`docs/i18n-keys.md`](docs/i18n-keys.md) | my/en language key pairs |
 | [`docs/schema-cache.md`](docs/schema-cache.md) | Schema cache on shared hosting |
+| [`docs/order-rate-limit.md`](docs/order-rate-limit.md) | Table burst and delivery anti double-tap |
+| [`docs/cart-limits.md`](docs/cart-limits.md) | Cart qty and item count limits |
 | [`docs/meta-ads.md`](docs/meta-ads.md) | WhatsApp Meta Ads playbook |
 | [`docs/meta-ads-checklist.md`](docs/meta-ads-checklist.md) | Pre-publish Ads checklist |
 | [`docs/meta-ads-day4-review.md`](docs/meta-ads-day4-review.md) | Day-4 Ads review decisions |
