@@ -73,6 +73,12 @@ Do **not** commit `config/config.php`, `leads/`, or raw WhatsApp photo dumps.
 | [`docs/schema-cache.md`](docs/schema-cache.md) | Schema cache on shared hosting |
 | [`docs/order-rate-limit.md`](docs/order-rate-limit.md) | Table burst and delivery anti double-tap |
 | [`docs/cart-limits.md`](docs/cart-limits.md) | Cart qty and item count limits |
+| [`docs/cancel-order.md`](docs/cancel-order.md) | Owner-only order cancel / void |
+| [`docs/kitchen-stations.md`](docs/kitchen-stations.md) | Kitchen / drinks / Pro stations |
+| [`docs/item-status-flow.md`](docs/item-status-flow.md) | Order item status transitions |
+| [`docs/order-history-retention.md`](docs/order-history-retention.md) | History retention and purge |
+| [`docs/menu-categories.md`](docs/menu-categories.md) | Customer menu tabs vs stations |
+| [`docs/mark-paid.md`](docs/mark-paid.md) | Kasir mark-paid and e-receipt |
 | [`docs/meta-ads.md`](docs/meta-ads.md) | WhatsApp Meta Ads playbook |
 | [`docs/meta-ads-checklist.md`](docs/meta-ads-checklist.md) | Pre-publish Ads checklist |
 | [`docs/meta-ads-day4-review.md`](docs/meta-ads-day4-review.md) | Day-4 Ads review decisions |
